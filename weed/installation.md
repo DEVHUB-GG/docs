@@ -33,13 +33,15 @@ Both are required. The assets resource contains no code, only stream files.
 {% step %}
 ### Add the items to your inventory
 
-The resource ships an `items/` folder with an `items.lua` file and an `img/` folder with every item image.
+The resource ships an `items/` folder with one file per framework and an `img/` folder with every item image. Use the one that matches your inventory:
 
-* Open `items/items.lua`. It contains three ready-made blocks, one after the other:
-  * **qb-core**: paste into `qb-core/shared/items.lua`.
-  * **ox\_inventory**: paste into `ox_inventory/data/items.lua`.
-  * **ESX without ox\_inventory**: an `INSERT IGNORE INTO items` query to run on your database.
-* Copy every `.png` from `items/img/` into your inventory's image folder (for example `qb-inventory/html/images` or `ox_inventory/web/images`).
+| File | What to do with it |
+| --- | --- |
+| `items/qb/items.lua` | **qb-core**: paste into `qb-core/shared/items.lua`. |
+| `items/ox/items.lua` | **ox\_inventory**: paste into `ox_inventory/data/items.lua`. |
+| `items/esx/items.sql` | **ESX without ox\_inventory**: run it on your database. |
+
+Then copy every `.png` from `items/img/` into your inventory's image folder (for example `qb-inventory/html/images` or `ox_inventory/web/images`).
 
 There are 78 items, all starting with `devhub_weed_`: pots, soils, fertilizers, water, the rescue spray, seeds, wet and dried buds, pollen, joints, bags and bricks of every strain, the packing kits, the catalyst, the drying rack and the packing table. The full list is on [strains-and-items.md](strains-and-items.md "mention").
 

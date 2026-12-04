@@ -35,7 +35,7 @@ Five base strains are sold as seeds; four mutation strains only come from [cross
 
 ## <mark style="color:yellow;">**Items**</mark>
 
-All 78 items start with `devhub_weed_`. Ready-made definitions for qb-core, ox\_inventory and ESX, and an image for every item, are in the `items/` folder of the resource, see [installation.md](installation.md "mention").
+All 78 items start with `devhub_weed_`. Ready-made definitions for qb-core (`items/qb`), ox\_inventory (`items/ox`) and ESX (`items/esx`), and an image for every item (`items/img`), ship with the resource, see [installation.md](installation.md "mention").
 
 ### Supplies and equipment
 

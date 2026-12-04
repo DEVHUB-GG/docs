@@ -57,7 +57,7 @@ No. The script creates its tables on start. Import it only when your database us
 
 <summary>A player bought something and nothing arrived</summary>
 
-The item is missing from your inventory. Add the items from `items/items.lua` and copy the images from `items/img/`, see [installation.md](installation.md "mention"). Every item name starts with `devhub_weed_`.
+The item is missing from your inventory. Add the items from the file for your framework in `items/` (`qb`, `ox` or `esx`) and copy the images from `items/img/`, see [installation.md](installation.md "mention"). Every item name starts with `devhub_weed_`.
 
 </details>
 
