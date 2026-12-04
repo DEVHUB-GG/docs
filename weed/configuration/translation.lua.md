@@ -41,11 +41,9 @@ shop_bought = 'Zakup za $%{cena} zakonczony.',
 {% endstep %}
 
 {% step %}
-### Do not delete keys, and keep one entry per line
+### Do not delete keys
 
 A key that is missing shows up in game as the key itself. If you do not want a text, set it to an empty string rather than removing the line.
-
-Keep every entry on a single line. The file is also read by the interface, which expects one `key = 'text',` per line.
 {% endstep %}
 {% endstepper %}
 
