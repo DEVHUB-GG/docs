@@ -17,5 +17,5 @@ jobs:
       - name: Trigger devhub.gg redeploy
         run: |
           curl --fail --silent --show-error -X POST \
-            "https://coolify.devhub.gg/api/v1/deploy?uuid=fyw6zr2b4kjkpkn2m3zd3bvr&force=false" \
+            "https://coolify.devhub.gg/api/v1/deploy?uuid=fyw6zr2b4kjkpkn2m3zd3bvr&force=true" \
             -H "Authorization: Bearer ${{ secrets.COOLIFY_TOKEN }}"
